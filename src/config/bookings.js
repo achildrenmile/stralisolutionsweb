@@ -1,15 +1,16 @@
-// Booking URLs configuration
-// Update these URLs to change booking destinations across the site
+// Booking URLs configuration (Microsoft Bookings)
+// Direct link to the Engpass-Check service, so visitors land on the calendar
+// without having to pick a service first.
+
+const ENGPASS_CHECK =
+  'https://bookings.cloud.microsoft/book/ITAssessment1@strali.solutions/s/BGfjgTUS00GW7U4E13CLsA2';
 
 export const BOOKING_URLS = {
-  // IT Assessment booking (used on /assessment page)
-  itAssessment: 'https://outlook.office.com/book/ITAssessment1@strali.solutions/',
+  // Engpass-Check booking (used on /assessment page)
+  itAssessment: ENGPASS_CHECK,
 
-  // Full Demo Access booking (used for demo requests)
-  fullDemoAccess: 'https://outlook.office365.com/book/AZFullDemoAccess@strali.solutions/',
-
-  // Initial Assessment / Exploratory Call (used in contact section)
-  initialAssessment: 'https://outlook.office.com/book/ITAssessment1@strali.solutions/',
+  // Booking box in the contact section
+  initialAssessment: ENGPASS_CHECK,
 };
 
 export default BOOKING_URLS;

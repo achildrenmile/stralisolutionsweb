@@ -64,7 +64,7 @@ Most AI projects fail because of the data underneath, not the model: knowledge i
 
 ## Contact
 
-- Free Engpass-Check booking: https://outlook.office.com/book/ITAssessment1@strali.solutions/
+- Free Engpass-Check booking: https://bookings.cloud.microsoft/book/ITAssessment1@strali.solutions/s/BGfjgTUS00GW7U4E13CLsA2
 - Email: office@strali.solutions
 - Phone: +43 676 96 58 016
 - Address: Nötsch 219, 9611 Nötsch im Gailtal, Austria
