@@ -108,7 +108,15 @@ export const homeContent = {
         { title: 'Analyse', text: 'Ich schaue mir die Arbeit an, nicht nur die Systeme: wo gesucht, gewartet und doppelt gemacht wird. Ergebnis ist ein Problem mit messbarem Ziel.' },
         { title: 'Umsetzung', text: 'Ein kleiner Schnitt mit echten Daten, auf Ihrer Infrastruktur oder in Ihrem Tenant. Modell und Werkzeuge passend zur Aufgabe.' },
         { title: 'Validierung', text: 'Goldene Fragen mit Ihren Fachleuten, Messung vorher und nachher. Ausgerollt wird, was nachweisbar funktioniert.' }
-      ]
+      ],
+      engagementTitle: 'Formen der Zusammenarbeit',
+      engagement: [
+        { title: 'Festpreis-Pakete', text: 'Für klar umrissene Aufgaben wie Engpass-Analyse, Architektur-Review oder einen ersten Umsetzungsschritt. Sie wissen vorher, was es kostet.' },
+        { title: 'Zeit & Aufwand', text: 'Für laufende Begleitung, Projektleitung oder wenn sich der Umfang erst zeigt. Abgerechnet wird der tatsächliche Aufwand, nachvollziehbar dokumentiert.' },
+        { title: 'Direkt oder über Rahmenverträge', text: 'Direkt beauftragt oder über bestehende Rahmenverträge und Personaldienstleister, wie es in größeren Unternehmen üblich ist.' },
+        { title: 'Übergabe inklusive', text: 'Entscheidungen in Architecture Decision Records, Code und Daten gehören Ihnen. Ihr Team kann jederzeit übernehmen.' }
+      ],
+      terms: 'Konditionen richten sich nach Umfang und werden im Gespräch vereinbart.'
     },
     principles: {
       label: 'Grundsätze',
@@ -340,7 +348,15 @@ export const homeContent = {
         { title: 'Analysis', text: 'I look at the work, not just the systems: where people search, wait and do things twice. The result is one problem with a measurable goal.' },
         { title: 'Build', text: 'A small slice with real data, on your infrastructure or in your tenant. Model and tools chosen for the task.' },
         { title: 'Validation', text: 'Golden questions with your experts, measured before and after. What gets rolled out is what demonstrably works.' }
-      ]
+      ],
+      engagementTitle: 'Ways to work together',
+      engagement: [
+        { title: 'Fixed-price packages', text: 'For clearly scoped work such as a bottleneck analysis, an architecture review or a first delivery step. You know the cost up front.' },
+        { title: 'Time & materials', text: 'For ongoing support, project leadership or when the scope only becomes clear along the way. Billed on actual effort, documented transparently.' },
+        { title: 'Direct or via framework agreements', text: 'Engaged directly or through existing framework agreements and staffing partners, as is common in larger organisations.' },
+        { title: 'Handover included', text: 'Decisions recorded as architecture decision records, code and data belong to you. Your team can take over at any time.' }
+      ],
+      terms: 'Terms depend on scope and are agreed in conversation.'
     },
     principles: {
       label: 'Principles',

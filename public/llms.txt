@@ -46,6 +46,14 @@ golden questions. The client owns this layer; the model stays replaceable.
 ## Approach
 1. Engpass-Check (free, 30 minutes) 2. Analysis of the actual work 3. Small build with real data on the client's infrastructure or tenant 4. Validation with the client's experts, measured before and after
 
+## Engagement
+- Fixed-price packages for clearly scoped work (e.g. bottleneck analysis, architecture review, first delivery step)
+- Time & materials for ongoing support, project leadership or open scope; effort documented transparently
+- Engaged directly or via framework agreements and staffing partners
+- Handover included: decisions recorded as ADRs, code and data belong to the client, client team can take over
+- Rates: not published; terms depend on scope and are agreed in conversation
+- Entry point: free 30-minute Engpass-Check (Bottleneck Check), booking via https://outlook.office.com/book/ITAssessment1@strali.solutions/
+
 ## Principles
 - Your world model belongs to you; models are replaceable
 - No AI for the sake of AI; if a spreadsheet or process change is enough, say so

@@ -21,6 +21,19 @@ const Approach = () => {
             </li>
           ))}
         </ol>
+
+        <div className="mt-16">
+          <h3 className="text-xl font-semibold tracking-tight text-[var(--text)]">{t.engagementTitle}</h3>
+          <div className="mt-6 grid gap-x-10 sm:grid-cols-2 lg:grid-cols-4">
+            {t.engagement.map((e) => (
+              <div key={e.title} className="border-t border-[var(--border)] py-5">
+                <p className="font-semibold text-[var(--text)]">{e.title}</p>
+                <p className="mt-2 leading-relaxed text-[var(--text-muted)]">{e.text}</p>
+              </div>
+            ))}
+          </div>
+          <p className="mt-4 text-sm text-[var(--text-muted)]">{t.terms}</p>
+        </div>
       </div>
     </section>
   );
