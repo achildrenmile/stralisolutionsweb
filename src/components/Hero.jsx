@@ -58,7 +58,7 @@ const DataLayerDiagram = ({ d }) => (
 
     <Connector />
 
-    {/* Model: replaceable */}
+    {/* Model: changeable */}
     <div className="rounded-md border border-dashed border-[var(--border-strong)] p-4">
       <div className="flex items-baseline justify-between">
         <p className="text-sm font-semibold text-[var(--text)]">{d.models}</p>

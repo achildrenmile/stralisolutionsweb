@@ -1,6 +1,6 @@
 # Strali Solutions
 
-> Strali Solutions e.U. is an IT consulting company in Nötsch im Gailtal, Carinthia, Austria, founded in 2017 by Ing. Michael Linder, MSc (Senior Solutions Architect, 20+ years of enterprise IT). Core focus: the data layer that gets company knowledge to AI agents reliably and verifiably — under the client's control, with a replaceable model. Also: agentic AI, Microsoft 365 & Copilot, Google Gemini, software architecture, security by design, project leadership and mentoring. Clients range from SMBs in Carinthia to large enterprises across Austria. German and English.
+> Strali Solutions e.U. is an IT consulting company in Nötsch im Gailtal, Carinthia, Austria, founded in 2017 by Ing. Michael Linder, MSc (Senior Solutions Architect, 20+ years of enterprise IT). Core focus: the data layer that gets company knowledge to AI agents reliably and verifiably — under the client's control, with a model that can be changed. Also: agentic AI, Microsoft 365 & Copilot, Google Gemini, software architecture, security by design, project leadership and mentoring. Clients range from SMBs in Carinthia to large enterprises across Austria. German and English.
 
 Tagline: "KI, die Ihr Unternehmen wirklich kennt." (AI that actually knows your business.)
 Principle: Verifiable, not just plausible.
@@ -14,7 +14,7 @@ Principle: Verifiable, not just plausible.
 
 ## Positioning
 
-Most AI projects fail because of the data underneath, not the model: knowledge is scattered, nobody knows which version is current, answers cannot be verified, and data goes to AI providers without a conscious decision. Strali Solutions builds the data layer between company knowledge and AI agents: sources connected in a controlled way, permissions passed through, provenance and freshness tracked, answers validated against golden questions. The client owns this layer; the model stays replaceable.
+Most AI projects fail because of the data underneath, not the model: knowledge is scattered, nobody knows which version is current, answers cannot be verified, and data goes to AI providers without a conscious decision. Strali Solutions builds the data layer between company knowledge and AI agents: sources connected in a controlled way, permissions passed through, provenance and freshness tracked, answers validated against a set of test questions. The client owns this layer: structure, permissions, provenance and the test set for correct answers. The source data stays in the client's systems. The model can be changed; the test set shows whether answers are still correct afterwards.
 
 ## Services
 
@@ -31,7 +31,7 @@ Most AI projects fail because of the data underneath, not the model: knowledge i
 1. Engpass-Check: free, about 30 minutes — symptom, cost, urgency
 2. Analysis of the actual work: where people search, wait or do things twice; result is one problem with a measurable goal
 3. Build: a small slice with real data, on the client's infrastructure or tenant
-4. Validation: golden questions with the client's experts, measured before and after; only what demonstrably works gets rolled out
+4. Validation: test questions with the client's experts, measured before and after; only what demonstrably works gets rolled out
 
 ## Engagement
 
@@ -44,7 +44,7 @@ Most AI projects fail because of the data underneath, not the model: knowledge i
 
 ## Principles
 
-- Your world model belongs to you; models are replaceable
+- Company knowledge stays with the client: the data layer and the standard for correct answers are owned by the client; the model can be changed and re-validated against the test set
 - No AI for the sake of AI; if a spreadsheet, a script or a process change is enough, the client is told so
 - Verifiable, not just plausible: every answer with a source, every change against tests; what cannot be verified is not automated
 - Security lives in the data layer: access is filtered before anything reaches the model, not requested in a prompt

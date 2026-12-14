@@ -280,7 +280,7 @@ const faqSchema = {
       name: 'Bleiben meine Daten unter meiner Kontrolle?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Ja. Die Datenschicht gehört Ihnen und läuft auf Ihrer Infrastruktur oder in Ihrem Tenant. Berechtigungen werden durchgereicht, jede Abfrage wird protokolliert, und sensible Daten können mit lokalen Modellen verarbeitet werden. Das KI-Modell bleibt austauschbar.'
+        text: 'Ja. Die Datenschicht gehört Ihnen und läuft auf Ihrer Infrastruktur oder in Ihrem Tenant. Berechtigungen werden durchgereicht, jede Abfrage wird protokolliert, und sensible Daten können mit lokalen Modellen verarbeitet werden. Das KI-Modell lässt sich wechseln. Mit festen Prüffragen wird gemessen, ob die Antworten danach noch stimmen.'
       }
     },
     {

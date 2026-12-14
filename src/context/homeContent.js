@@ -34,7 +34,7 @@ export const homeContent = {
         layerNote: 'gehört Ihnen',
         layerItems: ['Berechtigungen', 'Herkunft', 'Aktualität', 'Prüfung'],
         models: 'Modell',
-        modelsNote: 'austauschbar',
+        modelsNote: 'wechselbar',
         modelItems: ['Copilot', 'Gemini', 'Claude', 'lokal'],
         output: 'Antwort mit Quelle'
       }
@@ -57,12 +57,12 @@ export const homeContent = {
       primary: {
         tag: 'Schwerpunkt',
         title: 'Datenschicht für KI-Agents',
-        text: 'Damit Agents mit Ihrem Firmenwissen arbeiten, ohne zu raten: Ich bereite Ihre Quellen auf, binde sie kontrolliert an und mache Antworten überprüfbar. Ihre Daten bleiben unter Ihrer Kontrolle, das Modell bleibt austauschbar.',
+        text: 'Damit Agents mit Ihrem Firmenwissen arbeiten, ohne zu raten: Ich bereite Ihre Quellen auf, binde sie kontrolliert an und mache Antworten überprüfbar. Ihre Daten bleiben unter Ihrer Kontrolle, das Modell bleibt wechselbar.',
         points: [
           'RAG, Agentic RAG und Knowledge Graphs',
           'MCP-Server oder Code-on-Demand statt Tool-Wildwuchs',
           'Berechtigungen durchgereicht, jede Abfrage protokolliert',
-          'Goldene Fragen und Regressionstests mit Ihren Fachleuten',
+          'Prüffragen und Regressionstests mit Ihren Fachleuten',
           'Lokale Modelle für Sensibles, Frontier-Modelle, wo es passt'
         ]
       },
@@ -107,7 +107,7 @@ export const homeContent = {
         { title: 'Engpass-Check', text: '30 Minuten, kostenlos. Welches Symptom spüren Sie, was kostet es, wie dringend ist es?' },
         { title: 'Analyse', text: 'Ich schaue mir die Arbeit an, nicht nur die Systeme: wo gesucht, gewartet und doppelt gemacht wird. Ergebnis ist ein Problem mit messbarem Ziel.' },
         { title: 'Umsetzung', text: 'Ein kleiner Schnitt mit echten Daten, auf Ihrer Infrastruktur oder in Ihrem Tenant. Modell und Werkzeuge passend zur Aufgabe.' },
-        { title: 'Validierung', text: 'Goldene Fragen mit Ihren Fachleuten, Messung vorher und nachher. Ausgerollt wird, was nachweisbar funktioniert.' }
+        { title: 'Validierung', text: 'Prüffragen mit Ihren Fachleuten, Messung vorher und nachher. Ausgerollt wird, was nachweisbar funktioniert.' }
       ],
       engagementTitle: 'Formen der Zusammenarbeit',
       engagement: [
@@ -122,7 +122,7 @@ export const homeContent = {
       label: 'Grundsätze',
       title: 'Woran Sie mich messen können',
       items: [
-        { title: 'Ihr Weltmodell gehört Ihnen.', text: 'Modelle sind austauschbar. Ihre Datenschicht, Ihre Berechtigungen und Ihr Maßstab für richtige Antworten sind es nicht.' },
+        { title: 'Ihr Firmenwissen bleibt Ihres.', text: 'Struktur, Berechtigungen und der Maßstab für richtige Antworten gehören Ihnen und laufen unter Ihrer Kontrolle. Das Modell lässt sich wechseln. Ob danach noch alles stimmt, zeigen die Prüffragen.' },
         { title: 'Keine KI um der KI willen.', text: 'Wenn ein Excel, ein Skript oder eine Prozessänderung reicht, sage ich Ihnen das.' },
         { title: 'Prüfbar statt plausibel.', text: 'Jede Antwort mit Quelle, jede Änderung gegen Tests. Was sich nicht prüfen lässt, wird nicht automatisiert.' },
         { title: 'Sicherheit in der Datenschicht.', text: 'Zugriffe werden gefiltert, bevor etwas beim Modell ankommt, nicht per Prompt erbeten.' }
@@ -266,7 +266,7 @@ export const homeContent = {
         layerNote: 'owned by you',
         layerItems: ['Permissions', 'Provenance', 'Freshness', 'Validation'],
         models: 'Model',
-        modelsNote: 'replaceable',
+        modelsNote: 'changeable',
         modelItems: ['Copilot', 'Gemini', 'Claude', 'local'],
         output: 'Answer with source'
       }
@@ -289,12 +289,12 @@ export const homeContent = {
       primary: {
         tag: 'Core focus',
         title: 'Data layer for AI agents',
-        text: 'So agents work with your company knowledge instead of guessing: I prepare your sources, connect them in a controlled way and make answers verifiable. Your data stays under your control, the model stays replaceable.',
+        text: 'So agents work with your company knowledge instead of guessing: I prepare your sources, connect them in a controlled way and make answers verifiable. Your data stays under your control, the model can be changed.',
         points: [
           'RAG, agentic RAG and knowledge graphs',
           'MCP servers or code on demand instead of tool sprawl',
           'Permissions passed through, every query logged',
-          'Golden questions and regression tests with your domain experts',
+          'Test questions and regression tests with your domain experts',
           'Local models for sensitive data, frontier models where they fit'
         ]
       },
@@ -339,7 +339,7 @@ export const homeContent = {
         { title: 'Bottleneck Check', text: '30 minutes, free. What symptom do you feel, what does it cost, how urgent is it?' },
         { title: 'Analysis', text: 'I look at the work, not just the systems: where people search, wait and do things twice. The result is one problem with a measurable goal.' },
         { title: 'Build', text: 'A small slice with real data, on your infrastructure or in your tenant. Model and tools chosen for the task.' },
-        { title: 'Validation', text: 'Golden questions with your experts, measured before and after. What gets rolled out is what demonstrably works.' }
+        { title: 'Validation', text: 'Test questions with your experts, measured before and after. What gets rolled out is what demonstrably works.' }
       ],
       engagementTitle: 'Ways to work together',
       engagement: [
@@ -354,7 +354,7 @@ export const homeContent = {
       label: 'Principles',
       title: 'What you can hold me to',
       items: [
-        { title: 'Your world model belongs to you.', text: 'Models are replaceable. Your data layer, your permissions and your standard for a correct answer are not.' },
+        { title: 'Your company knowledge stays yours.', text: 'Structure, permissions and the standard for a correct answer belong to you and run under your control. The model can be changed. Whether everything is still right afterwards, the test questions show.' },
         { title: 'No AI for the sake of AI.', text: 'If a spreadsheet, a script or a process change is enough, I’ll tell you.' },
         { title: 'Verifiable, not just plausible.', text: 'Every answer with a source, every change against tests. What can’t be verified doesn’t get automated.' },
         { title: 'Security lives in the data layer.', text: 'Access is filtered before anything reaches the model, not requested politely in a prompt.' }
