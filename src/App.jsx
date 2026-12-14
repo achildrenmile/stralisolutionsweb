@@ -5,12 +5,15 @@ import Header from './components/Header';
 import Hero from './components/Hero';
 import About from './components/About';
 import Services from './components/Services';
+import Problem from './components/Problem';
+import Approach from './components/Approach';
+import Principles from './components/Principles';
+import BlogTeaser from './components/BlogTeaser';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import Impressum from './components/Impressum';
 import PrivacyPolicy from './components/PrivacyPolicy';
 import ITAssessment from './components/ITAssessment';
-import SelectedPublicWork from './components/SelectedPublicWork';
 import AIPlatforms from './components/AIPlatforms';
 import NotFound from './components/NotFound';
 import ChatWidget from './components/ChatWidget';
@@ -34,7 +37,7 @@ const businessSchema = {
   '@id': 'https://strali.solutions/#business',
   name: 'Strali Solutions e.U.',
   alternateName: ['Strali Solutions', 'Strali IT Consulting', 'Strali IT Beratung Nötsch'],
-  description: 'IT Consulting, IT Beratung, Digitalisierung, AI und Software Engineering in Nötsch im Gailtal, Kärnten, Österreich. Ihr IT Partner im Gailtal.',
+  description: 'IT Beratung in Nötsch im Gailtal, Kärnten: Datenschicht für KI-Agents, Agentic AI, RAG, Microsoft 365 & Copilot, Google Gemini, Software-Architektur und Security-by-Design.',
   url: 'https://strali.solutions',
   logo: {
     '@type': 'ImageObject',
@@ -104,8 +107,8 @@ const businessSchema = {
     jobTitle: 'IT Consultant'
   },
   foundingDate: '2017',
-  slogan: 'Schnell. Direkt. Unkompliziert.',
-  keywords: 'IT Consulting, IT Beratung, Digitalisierung, AI, Künstliche Intelligenz, Microsoft 365, Nötsch, Nötsch im Gailtal, Gailtal, Kärnten, Consulting',
+  slogan: 'KI, die Ihr Unternehmen wirklich kennt.',
+  keywords: 'IT Consulting, IT Beratung, KI Beratung, Agentic AI, RAG, KI-Agents, Microsoft 365, Copilot, Google Gemini, Digitalisierung, Nötsch, Nötsch im Gailtal, Gailtal, Kärnten',
   sameAs: []
 };
 
@@ -123,8 +126,11 @@ const serviceSchema = {
     'Digitalization',
     'Digitalisierung',
     'Microsoft 365 Consulting',
+    'Google Gemini Consulting',
     'AI Consulting',
     'KI Beratung',
+    'Agentic AI',
+    'RAG / Retrieval-Augmented Generation',
     'Consulting'
   ],
   areaServed: ['Nötsch im Gailtal', 'Gailtal', 'Kärnten', 'Austria'],
@@ -207,6 +213,11 @@ const organizationSchema = {
     'IT Beratung',
     'Microsoft 365',
     'Microsoft Copilot',
+    'Google Gemini',
+    'Retrieval-Augmented Generation',
+    'Agentic AI',
+    'Model Context Protocol',
+    'Knowledge Graphs',
     'Software Architecture',
     'Digital Transformation',
     'Digitalisierung',
@@ -217,7 +228,7 @@ const organizationSchema = {
     'Künstliche Intelligenz',
     'Consulting'
   ],
-  slogan: 'Schnell. Direkt. Unkompliziert.'
+  slogan: 'KI, die Ihr Unternehmen wirklich kennt.'
 };
 
 // FAQ schema for common questions - optimized for local SEO keywords
@@ -227,18 +238,18 @@ const faqSchema = {
   mainEntity: [
     {
       '@type': 'Question',
-      name: 'Was ist ein IT-Assessment?',
+      name: 'Was ist der Engpass-Check?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Ein IT-Assessment ist eine kostenlose, unverbindliche Analyse Ihrer aktuellen IT-Infrastruktur. Wir identifizieren Optimierungspotenziale und geben individuelle Handlungsempfehlungen für Ihr Unternehmen.'
+        text: 'Der Engpass-Check ist ein kostenloses, unverbindliches Gespräch von etwa 30 Minuten. Gemeinsam finden wir heraus, wo in Ihrem Unternehmen Zeit und Geld verloren gehen und ob KI dafür die richtige Antwort ist. Sie bekommen eine ehrliche Einschätzung und einen konkreten nächsten Schritt.'
       }
     },
     {
       '@type': 'Question',
-      name: 'Welche Dienstleistungen bietet Strali Solutions an?',
+      name: 'Welche Leistungen bietet Strali Solutions an?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Wir bieten IT Consulting, IT Beratung, Microsoft 365 & Copilot Beratung, Digitalisierung, AI/KI Beratung, Security-by-Design, Software Engineering & Architektur sowie Projektmanagement für Unternehmen in Kärnten und ganz Österreich.'
+        text: 'Schwerpunkt ist die Datenschicht für KI-Agents: Firmenwissen so aufbereiten und anbinden (RAG, Knowledge Graph, MCP), dass Antworten verlässlich und prüfbar sind. Dazu Agentic AI und Automatisierung, Microsoft 365 & Copilot, Google Gemini, Engpass-Analyse, Software-Architektur und Security-by-Design.'
       }
     },
     {
@@ -246,23 +257,23 @@ const faqSchema = {
       name: 'Wo befindet sich Strali Solutions?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Strali Solutions e.U. hat seinen Sitz in Nötsch im Gailtal, Kärnten, Österreich. Wir sind Ihr IT Partner im Gailtal und betreuen Kunden in der Region Villach, Hermagor sowie in ganz Österreich - sowohl vor Ort als auch remote.'
+        text: 'Strali Solutions e.U. hat seinen Sitz in Nötsch im Gailtal, Kärnten, Österreich. Termine finden vor Ort in Kärnten (Villach, Hermagor, Gailtal) oder remote in ganz Österreich statt.'
       }
     },
     {
       '@type': 'Question',
-      name: 'Bietet Strali Solutions AI und KI Beratung an?',
+      name: 'Bleiben meine Daten unter meiner Kontrolle?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Ja, wir bieten umfassende AI und KI Beratung an. Dies umfasst Microsoft Copilot Integration, AI Security sowie die Einführung von künstlicher Intelligenz in Geschäftsprozesse. Als IT Consulting Partner unterstützen wir Sie bei der digitalen Transformation mit AI-Lösungen.'
+        text: 'Ja. Die Datenschicht gehört Ihnen und läuft auf Ihrer Infrastruktur oder in Ihrem Tenant. Berechtigungen werden durchgereicht, jede Abfrage wird protokolliert, und sensible Daten können mit lokalen Modellen verarbeitet werden. Das KI-Modell bleibt austauschbar.'
       }
     },
     {
       '@type': 'Question',
-      name: 'Was kostet IT Beratung bei Strali Solutions?',
+      name: 'Was kostet die Beratung?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Wir bieten ein kostenloses IT-Assessment als ersten Schritt an. Damit können Sie unverbindlich unsere IT Beratung kennenlernen. Die weiteren Kosten richten sich nach Ihrem individuellen Bedarf und werden transparent kommuniziert.'
+        text: 'Der Engpass-Check ist kostenlos. Weitere Schritte werden nach Umfang transparent angeboten, typischerweise beginnend mit einem kleinen, messbaren Umsetzungsschritt.'
       }
     }
   ]
@@ -343,16 +354,19 @@ const Homepage = ({ isMenuOpen, setIsMenuOpen }) => {
   return (
     <>
       <SEO
-        title="Strali Solutions | IT Consulting & IT Beratung in Nötsch im Gailtal, Kärnten"
-        description="Ihr IT Partner in Nötsch im Gailtal, Kärnten. IT Consulting, IT Beratung, Microsoft 365, AI, Digitalisierung und Software Engineering. Schnell. Direkt. Unkompliziert."
+        title="Strali Solutions | KI, Daten & IT-Architektur – IT Beratung in Kärnten"
+        description="IT Beratung aus Nötsch im Gailtal, Kärnten: Datenschicht für KI-Agents, Agentic AI, Microsoft 365 & Copilot, Google Gemini, Software-Architektur. Prüfbar statt plausibel."
         canonical="https://strali.solutions/"
         structuredData={homepageSchema}
       />
       <Hero />
+      <Problem />
       <Services />
+      <Approach />
+      <Principles />
       <AIPlatforms />
       <About />
-      <SelectedPublicWork />
+      <BlogTeaser />
       <Contact />
     </>
   );

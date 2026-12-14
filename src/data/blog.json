@@ -1,0 +1,42 @@
+{
+  "de": [
+    {
+      "title": "Software Factory: Die Agents sind nicht die Fabrik",
+      "url": "https://rednil.at/blog/die-agents-sind-nicht-die-fabrik/",
+      "date": "2026-12-13",
+      "description": ""
+    },
+    {
+      "title": "AI first: Was mein Agent auf dem Omarchy-Rechner den ganzen Tag macht",
+      "url": "https://rednil.at/blog/omarchy-im-alltag/",
+      "date": "2026-11-06",
+      "description": ""
+    },
+    {
+      "title": "Markieren ist nicht Kontrollieren",
+      "url": "https://rednil.at/blog/markieren-ist-nicht-kontrollieren/",
+      "date": "2026-10-27",
+      "description": ""
+    }
+  ],
+  "en": [
+    {
+      "title": "Software Factory: The Agents Are Not the Factory",
+      "url": "https://rednil.at/en/blog/the-agents-are-not-the-factory/",
+      "date": "2026-12-13",
+      "description": ""
+    },
+    {
+      "title": "AI First: What My Agent Does All Day on the Omarchy Machine",
+      "url": "https://rednil.at/en/blog/omarchy-in-daily-use/",
+      "date": "2026-11-06",
+      "description": ""
+    },
+    {
+      "title": "Marking Is Not Controlling",
+      "url": "https://rednil.at/en/blog/marking-is-not-controlling/",
+      "date": "2026-10-27",
+      "description": ""
+    }
+  ]
+}

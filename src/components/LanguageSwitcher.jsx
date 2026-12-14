@@ -3,30 +3,24 @@ import { useLanguage } from '../context/LanguageContext';
 const LanguageSwitcher = () => {
   const { language, setLanguage } = useLanguage();
 
+  const option = (code, label) => (
+    <button
+      onClick={() => setLanguage(code)}
+      className={`px-1 font-mono text-xs transition-colors ${
+        language === code ? 'text-[var(--text)]' : 'text-[var(--text-faint)] hover:text-[var(--text)]'
+      }`}
+      aria-label={label}
+      aria-pressed={language === code}
+    >
+      {code.toUpperCase()}
+    </button>
+  );
+
   return (
-    <div className="lang-switch flex gap-1 p-1 rounded-lg">
-      <button
-        onClick={() => setLanguage('de')}
-        className={`lang-btn px-3 py-1 rounded-md text-sm font-medium ${
-          language === 'de'
-            ? 'active'
-            : 'text-[var(--text-muted)] hover:text-white'
-        }`}
-        aria-label="Deutsch"
-      >
-        DE
-      </button>
-      <button
-        onClick={() => setLanguage('en')}
-        className={`lang-btn px-3 py-1 rounded-md text-sm font-medium ${
-          language === 'en'
-            ? 'active'
-            : 'text-[var(--text-muted)] hover:text-white'
-        }`}
-        aria-label="English"
-      >
-        EN
-      </button>
+    <div className="flex items-center">
+      {option('de', 'Deutsch')}
+      <span className="font-mono text-xs text-[var(--border-strong)]">/</span>
+      {option('en', 'English')}
     </div>
   );
 };

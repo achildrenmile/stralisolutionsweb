@@ -91,15 +91,15 @@ const CookieConsent = () => {
           style={{ background: 'linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.5) 80%, transparent 100%)' }}
         >
           <div className="max-w-4xl mx-auto">
-            <div className="rounded-2xl p-6 shadow-2xl border border-gray-700" style={{ background: '#12121a', backdropFilter: 'blur(10px)' }}>
+            <div className="rounded-lg p-6 shadow-[0_8px_30px_rgba(15,18,24,0.12)] border border-[var(--border)]" style={{ background: '#ffffff' }}>
               {/* Main Content */}
               <div className="flex flex-col md:flex-row gap-6 items-start">
                 <div className="flex-1">
                   <div className="flex items-center gap-3 mb-3">
-                    <span className="text-2xl">🍪</span>
-                    <h3 className="text-lg font-semibold text-white">{t.title}</h3>
+                    
+                    <h3 className="text-lg font-semibold text-[var(--text)]">{t.title}</h3>
                   </div>
-                  <p className="text-gray-400 text-sm leading-relaxed">
+                  <p className="text-[var(--text-muted)] text-sm leading-relaxed">
                     {t.description}
                   </p>
 
@@ -133,20 +133,20 @@ const CookieConsent = () => {
                         className="overflow-hidden"
                       >
                         <div className="mt-4 space-y-3 text-sm">
-                          <div className="flex items-start gap-3 p-3 rounded-lg" style={{ background: 'rgba(255,255,255,0.05)' }}>
-                            <span className="text-green-400">✓</span>
+                          <div className="flex items-start gap-3 p-3 rounded-lg" style={{ background: 'var(--bg)' }}>
+                            <span className="text-emerald-700">✓</span>
                             <div className="flex-1">
-                              <p className="text-white font-medium">{t.essential.title}</p>
-                              <p className="text-gray-400 text-xs">{t.essential.description}</p>
+                              <p className="text-[var(--text)] font-medium">{t.essential.title}</p>
+                              <p className="text-[var(--text-muted)] text-xs">{t.essential.description}</p>
                             </div>
-                            <span className="text-gray-500 text-xs">{t.alwaysActive || 'Always active'}</span>
+                            <span className="text-[var(--text-faint)] text-xs">{t.alwaysActive || 'Always active'}</span>
                           </div>
-                          <div className="flex items-start gap-3 p-3 rounded-lg" style={{ background: 'rgba(255,255,255,0.05)' }}>
+                          <div className="flex items-start gap-3 p-3 rounded-lg" style={{ background: 'var(--bg)' }}>
                             {isManaging ? (
                               <button
                                 onClick={() => setAnalyticsEnabled(!analyticsEnabled)}
                                 className={`w-10 h-6 rounded-full transition-colors flex-shrink-0 ${
-                                  analyticsEnabled ? 'bg-[var(--accent)]' : 'bg-gray-600'
+                                  analyticsEnabled ? 'bg-[var(--accent)]' : 'bg-gray-300'
                                 }`}
                               >
                                 <div
@@ -156,11 +156,11 @@ const CookieConsent = () => {
                                 />
                               </button>
                             ) : (
-                              <span className="text-gray-400">○</span>
+                              <span className="text-[var(--text-muted)]">○</span>
                             )}
                             <div className="flex-1">
-                              <p className="text-white font-medium">{t.analytics.title}</p>
-                              <p className="text-gray-400 text-xs">{t.analytics.description}</p>
+                              <p className="text-[var(--text)] font-medium">{t.analytics.title}</p>
+                              <p className="text-[var(--text-muted)] text-xs">{t.analytics.description}</p>
                             </div>
                           </div>
                         </div>
@@ -183,7 +183,7 @@ const CookieConsent = () => {
                       </motion.button>
                       <motion.button
                         onClick={() => { setShowBanner(false); setIsManaging(false); }}
-                        className="px-6 py-3 rounded-lg font-medium text-sm border border-[var(--border)] text-gray-400 hover:text-white hover:border-gray-500 transition-colors whitespace-nowrap"
+                        className="px-6 py-3 rounded-lg font-medium text-sm border border-[var(--border)] text-[var(--text-muted)] hover:text-[var(--text)] hover:border-[var(--ink)] transition-colors whitespace-nowrap"
                         whileHover={{ scale: 1.02 }}
                         whileTap={{ scale: 0.98 }}
                       >
@@ -202,7 +202,7 @@ const CookieConsent = () => {
                       </motion.button>
                       <motion.button
                         onClick={handleAcceptEssential}
-                        className="px-6 py-3 rounded-lg font-medium text-sm border border-[var(--border)] text-gray-400 hover:text-white hover:border-gray-500 transition-colors whitespace-nowrap"
+                        className="px-6 py-3 rounded-lg font-medium text-sm border border-[var(--border)] text-[var(--text-muted)] hover:text-[var(--text)] hover:border-[var(--ink)] transition-colors whitespace-nowrap"
                         whileHover={{ scale: 1.02 }}
                         whileTap={{ scale: 0.98 }}
                       >
@@ -217,7 +217,7 @@ const CookieConsent = () => {
               <div className="mt-4 pt-4 border-t border-[var(--border)]">
                 <a
                   href="/impressum"
-                  className="text-xs text-gray-500 hover:text-[var(--accent-light)] transition-colors"
+                  className="text-xs text-[var(--text-faint)] hover:text-[var(--accent-light)] transition-colors"
                 >
                   {t.privacyLink}
                 </a>

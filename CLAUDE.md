@@ -15,6 +15,32 @@ Corporate website for Strali Solutions e.U., an IT consulting company based in C
 - React Router
 - Dual language support (DE/EN)
 
+## Relaunch (Dec 2026)
+
+Full redesign and repositioning. Supersedes the "Dark Theme Redesign" notes below.
+
+### Positioning
+- Core message: "KI, die Ihr Unternehmen wirklich kennt." — the data layer between company knowledge and AI agents
+- Written in first person ("ich"): clients work directly with Michael; avoid the label "One-Man-Show", stress documentation and client ownership instead
+- Services: Datenschicht für KI-Agents (core), Agentic AI, Microsoft 365/Copilot & Google Gemini, Engpass-Analyse, Architektur & Software Engineering, Security-by-Design
+- Free offer renamed from "KI-Potenzialcheck" to **"Engpass-Check"** (route `/assessment` and booking URL unchanged)
+
+### Design system (`src/index.css`)
+- Light theme: paper `--bg #f5f4ef`, ink `--ink #0f1218`, logo navy `--primary #1a237e` as the only accent
+- Fonts: IBM Plex Sans + IBM Plex Mono, self-hosted via `@fontsource` (no Google Fonts request)
+- Component classes: `.wrap`, `.eyebrow`, `.btn-solid`, `.btn-ink`, `.btn-line`, `.btn-on-ink`, `.panel`, `.tag`, `.field`
+- Legacy classes (`card-dark`, `btn-primary`, `input-dark`, …) are restyled for the light theme and still used by legal pages
+- No scroll-triggered fade-ins on content: everything is visible on first paint and in the prerendered HTML
+- Logo mark unchanged; wordmark rendered in ink on the light background (`Logo` in `Header.jsx`)
+
+### Structure
+- Homepage sections: Hero (with data-layer diagram) → Problem → Services → Approach (`#vorgehen`) → Principles → Demos (`#ai-platforms`) → About (`#über-uns`, incl. note on confidential work + GitHub/LinkedIn) → Contact (`#kontakt`)
+- Blog teaser (`#blog`): latest 3 posts from rednil.at, fetched at build time by `scripts/fetch-blog.mjs` (DE + EN RSS) into `src/data/blog.json`; if the feed is unreachable the committed snapshot is kept
+- The former references section (AZ time tracking) was removed from the homepage; the project stays on GitHub
+- Homepage, assessment, nav, footer and chat texts live in `src/context/homeContent.js`; legal texts stay in `LanguageContext.jsx`
+- Shared bits in `src/components/ui.jsx` (`SectionHead`, arrows)
+- `main.jsx` now always uses `createRoot`: hydrating the pretty-printed, German-only prerendered HTML caused React errors #418/#423
+
 ## Recent Changes (Dec 2025)
 
 ### Dark Theme Redesign

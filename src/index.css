@@ -2,144 +2,146 @@
 @tailwind components;
 @tailwind utilities;
 
+/*
+ * Strali Solutions — design tokens (2026 relaunch)
+ * Light, editorial look: warm paper, ink text, logo navy as the single accent.
+ * Fonts are self-hosted via @fontsource (no Google Fonts request, GDPR-friendly).
+ */
 :root {
+  --bg: #f5f4ef;
+  --surface: #ffffff;
+  --surface-muted: #efede6;
+  --ink: #0f1218;
+  --text: #0f1218;
+  --text-muted: #5a606b;
+  --text-faint: #8a8f98;
+  --border: #e2e0d8;
+  --border-strong: #cdc9bd;
+
+  /* Brand: logo navy */
   --primary: #1a237e;
-  --primary-light: #3949ab;
+  --primary-light: #283593;
   --primary-dark: #0d1442;
-  --accent: #4f46e5;
-  --accent-light: #818cf8;
-  --bg-dark: #0a0a0f;
-  --bg-card: rgba(255, 255, 255, 0.03);
-  --text: #f8fafc;
-  --text-muted: #94a3b8;
-  --border: rgba(255, 255, 255, 0.08);
+  --primary-tint: #e8eaf6;
+
+  /* Legacy aliases used by legal pages, chat and cookie banner */
+  --accent: var(--primary);
+  --accent-light: var(--primary-light);
+  --bg-dark: var(--bg);
+  --bg-card: var(--surface);
 }
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
 body {
-  background: var(--bg-dark);
+  background: var(--bg);
   color: var(--text);
+  font-feature-settings: 'ss01', 'ss02';
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
-/* Background gradient */
-.bg-gradient-dark {
-  background:
-    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(26, 35, 126, 0.25), transparent),
-    radial-gradient(ellipse 60% 40% at 100% 50%, rgba(79, 70, 229, 0.1), transparent);
+::selection {
+  background: var(--primary);
+  color: #fff;
 }
 
-/* Glassmorphism navigation */
-.nav-glass {
-  background: rgba(10, 10, 15, 0.9);
-  backdrop-filter: blur(20px);
-  border-bottom: 1px solid var(--border);
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
 }
 
-/* Dark cards */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+
+@layer components {
+  /* Layout */
+  .wrap {
+    @apply mx-auto w-full max-w-6xl px-5 md:px-8;
+  }
+
+  .eyebrow {
+    @apply font-mono text-xs uppercase tracking-[0.14em] text-[var(--text-muted)];
+  }
+
+  /* Buttons */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-3 text-sm font-medium transition-colors duration-150;
+  }
+  .btn-solid {
+    @apply btn bg-[var(--primary)] text-white hover:bg-[var(--primary-dark)];
+  }
+  .btn-ink {
+    @apply btn bg-[var(--ink)] text-white hover:bg-[var(--primary)];
+  }
+  .btn-line {
+    @apply btn border border-[var(--border-strong)] bg-transparent text-[var(--text)] hover:border-[var(--ink)];
+  }
+  .btn-on-ink {
+    @apply btn bg-white text-[var(--ink)] hover:bg-[var(--primary-tint)];
+  }
+
+  .link-arrow {
+    @apply inline-flex items-center gap-1.5 text-sm font-medium text-[var(--primary)] underline decoration-[var(--border-strong)] underline-offset-4 hover:decoration-[var(--primary)];
+  }
+
+  .tag {
+    @apply inline-flex items-center rounded border border-[var(--border)] bg-[var(--bg)] px-2 py-0.5 font-mono text-[11px] text-[var(--text-muted)];
+  }
+
+  .panel {
+    @apply rounded-lg border border-[var(--border)] bg-[var(--surface)];
+  }
+
+  .field {
+    @apply w-full rounded-md border border-[var(--border-strong)] bg-white px-3.5 py-2.5 text-[15px] text-[var(--text)] placeholder:text-[var(--text-faint)] focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary-tint)];
+  }
+}
+
+/*
+ * Legacy class names, restyled for the light theme.
+ * Still used by Impressum, Datenschutz and the cookie banner.
+ */
 .card-dark {
-  background: var(--bg-card);
+  background: var(--surface);
   border: 1px solid var(--border);
-  transition: all 0.4s ease;
 }
 
-.card-dark:hover {
-  border-color: var(--primary);
-  transform: translateY(-5px);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
-}
-
-/* Gradient text */
-.gradient-text {
-  background: linear-gradient(135deg, var(--accent-light), #a78bfa);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-/* Button styles */
 .btn-primary {
   background: var(--primary);
-  color: white;
-  transition: all 0.3s ease;
+  color: #fff;
+  transition: background-color 0.15s ease;
 }
-
 .btn-primary:hover {
-  background: var(--primary-light);
-  transform: translateY(-2px);
-  box-shadow: 0 10px 40px rgba(26, 35, 126, 0.4);
+  background: var(--primary-dark);
 }
 
-/* Form inputs dark theme */
+.gradient-text {
+  color: var(--primary);
+}
+
 .input-dark {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
+  background: #fff;
+  border: 1px solid var(--border-strong);
   color: var(--text);
-  transition: all 0.3s ease;
 }
-
 .input-dark:focus {
   outline: none;
   border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(26, 35, 126, 0.2);
+  box-shadow: 0 0 0 3px var(--primary-tint);
 }
 
-/* Section backgrounds */
+.bg-gradient-dark,
 .section-gradient {
-  background: linear-gradient(180deg, transparent, rgba(26, 35, 126, 0.05), transparent);
+  background: transparent;
 }
 
-/* Language switcher */
-.lang-switch {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-}
-
-.lang-btn {
-  transition: all 0.3s ease;
-}
-
-.lang-btn.active {
-  background: var(--primary);
-  color: white;
-}
-
-/* Animations */
-@keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes bounce {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(10px); }
-}
-
-.animate-fade-in-up {
-  animation: fadeInUp 0.8s ease forwards;
-}
-
-.animate-bounce-slow {
-  animation: bounce 2s ease infinite;
-}
-
-/* Modal overlay */
-.modal-overlay {
-  background: rgba(0, 0, 0, 0.8);
-  backdrop-filter: blur(10px);
-}
-
-/* Chat widget dark theme */
-.chat-window-dark {
-  background: white;
-  border-radius: 16px;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+.nav-glass {
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
 }

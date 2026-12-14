@@ -248,7 +248,7 @@ const ChatWidget = () => {
           <div className="relative">
             <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-full overflow-hidden border-2 border-white">
               <img
-                src="michi.jpg"
+                src="/michi.jpg"
                 alt="Support Agent"
                 className="w-full h-full object-cover"
               />
@@ -309,7 +309,7 @@ const ChatWidget = () => {
                   </div>
                 ) : (
                   <img
-                    src="michi.jpg"
+                    src="/michi.jpg"
                     alt="Support Agent"
                     className="w-full h-full object-cover"
                   />
