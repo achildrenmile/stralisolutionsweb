@@ -21,7 +21,7 @@ export const homeContent = {
       lead: 'Ich baue die Datenschicht, über die Ihr Firmenwissen sicher und nachprüfbar zu KI-Agents kommt. Unter Ihrer Kontrolle, mit dem Modell, das zur Aufgabe passt. Nicht KI um der KI willen, sondern dort, wo sie messbar etwas löst.',
       primary: 'Engpass-Check buchen',
       secondary: 'Live-Demos ansehen',
-      proof: ['20+ Jahre Enterprise-IT', 'Seit 2017 selbstständig', 'Live-Demos statt Folien'],
+      proof: ['20+ Jahre Enterprise-IT', 'Seit 2017 selbstständig', 'Öffentliche Live-Demos'],
       diagram: {
         caption: 'Wo ich ansetze',
         sources: 'Ihre Quellen',
@@ -130,7 +130,7 @@ export const homeContent = {
     },
     demos: {
       label: 'Demos',
-      title: 'Live statt Folien',
+      title: 'Selbst ausprobieren',
       intro: 'Meine Referenzarchitektur für RAG läuft öffentlich. Alle Komponenten sind Open Source und laufen auch auf Ihrer eigenen Hardware.',
       items: [
         { title: 'Architektur', text: 'Wie die Bausteine zusammenspielen, von der Datenaufnahme bis zur Antwort.', url: `${DEMO_BASE}/showcase`, cta: 'Architektur ansehen' },
@@ -253,7 +253,7 @@ export const homeContent = {
       lead: 'I build the data layer that gets your company knowledge to AI agents securely and verifiably. Under your control, with the model that fits the task. Not AI for the sake of AI, but where it measurably solves something.',
       primary: 'Book a Bottleneck Check',
       secondary: 'See the live demos',
-      proof: ['20+ years of enterprise IT', 'Independent since 2017', 'Live demos, not slides'],
+      proof: ['20+ years of enterprise IT', 'Independent since 2017', 'Public live demos'],
       diagram: {
         caption: 'Where I come in',
         sources: 'Your sources',
@@ -362,7 +362,7 @@ export const homeContent = {
     },
     demos: {
       label: 'Demos',
-      title: 'Live, not slides',
+      title: 'Try it yourself',
       intro: 'My RAG reference architecture runs in public. Every component is open source and runs on your own hardware too.',
       items: [
         { title: 'Architecture', text: 'How the building blocks fit together, from ingestion to answer.', url: `${DEMO_BASE}/showcase`, cta: 'View architecture' },

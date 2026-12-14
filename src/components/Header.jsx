@@ -56,7 +56,7 @@ const Header = ({ isMenuOpen, setIsMenuOpen }) => {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 bg-[var(--bg)]/95 backdrop-blur-sm transition-[border-color] ${
+      className={`fixed inset-x-0 top-0 z-50 bg-[#f5f4ef] transition-[border-color] ${
         scrolled || isMenuOpen ? 'border-b border-[var(--border)]' : 'border-b border-transparent'
       }`}
     >
