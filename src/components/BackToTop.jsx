@@ -46,7 +46,7 @@ const BackToTop = () => {
           transition={{ duration: 0.2 }}
           onClick={scrollToTop}
           onKeyDown={handleKeyDown}
-          className="fixed bottom-24 right-6 z-50 p-3 rounded-full bg-[var(--primary)] hover:bg-[var(--primary-light)] text-white shadow-lg cursor-pointer transition-colors focus:outline-none focus:ring-2 focus:ring-[var(--accent)] focus:ring-offset-2 focus:ring-offset-[var(--bg-dark)]"
+          className="fixed bottom-6 right-6 z-50 p-3 rounded-full bg-[var(--primary)] hover:bg-[var(--primary-light)] text-white shadow-lg cursor-pointer transition-colors focus:outline-none focus:ring-2 focus:ring-[var(--accent)] focus:ring-offset-2 focus:ring-offset-[var(--bg-dark)]"
           aria-label={t.ariaLabel}
           role="button"
           tabIndex={0}

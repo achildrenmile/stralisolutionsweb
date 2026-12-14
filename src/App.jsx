@@ -16,7 +16,6 @@ import PrivacyPolicy from './components/PrivacyPolicy';
 import ITAssessment from './components/ITAssessment';
 import AIPlatforms from './components/AIPlatforms';
 import NotFound from './components/NotFound';
-import ChatWidget from './components/ChatWidget';
 import CookieConsent from './components/CookieConsent';
 import BackToTop from './components/BackToTop';
 import { LanguageProvider } from './context/LanguageContext';
@@ -101,11 +100,7 @@ const businessSchema = {
       name: 'Austria'
     }
   ],
-  founder: {
-    '@type': 'Person',
-    name: 'Ing. Michael Linder, MSc.',
-    jobTitle: 'IT Consultant'
-  },
+  founder: { '@id': 'https://strali.solutions/#michael-linder' },
   foundingDate: '2017',
   slogan: 'KI, die Ihr Unternehmen wirklich kennt.',
   keywords: 'IT Consulting, IT Beratung, KI Beratung, Agentic AI, RAG, KI-Agents, Microsoft 365, Copilot, Google Gemini, Digitalisierung, Nötsch, Nötsch im Gailtal, Gailtal, Kärnten',
@@ -149,12 +144,36 @@ const websiteSchema = {
   publisher: {
     '@id': 'https://strali.solutions/#business'
   },
-  inLanguage: ['de-AT', 'en'],
-  potentialAction: {
-    '@type': 'SearchAction',
-    target: 'https://strali.solutions/?q={search_term_string}',
-    'query-input': 'required name=search_term_string'
-  }
+  inLanguage: ['de-AT', 'en']
+};
+
+// Person schema for the founder (who stands behind the work; links to verifiable profiles)
+const personSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  '@id': 'https://strali.solutions/#michael-linder',
+  name: 'Michael Linder',
+  honorificPrefix: 'Ing.',
+  honorificSuffix: 'MSc',
+  jobTitle: 'Senior Solutions Architect',
+  image: 'https://strali.solutions/michi.jpg',
+  worksFor: { '@id': 'https://strali.solutions/#organization' },
+  knowsAbout: [
+    'Retrieval-Augmented Generation',
+    'Agentic AI',
+    'Model Context Protocol',
+    'Knowledge Graphs',
+    'Microsoft 365',
+    'Google Gemini',
+    'Software Architecture',
+    'Platform Engineering',
+    'Project Management'
+  ],
+  sameAs: [
+    'https://linkedin.com/in/achildrenmile',
+    'https://github.com/achildrenmile',
+    'https://rednil.at'
+  ]
 };
 
 // Organization schema with enhanced details for Google Knowledge Panel
@@ -181,11 +200,7 @@ const organizationSchema = {
     '@type': 'Place',
     name: 'Nötsch im Gailtal, Kärnten, Austria'
   },
-  founder: {
-    '@type': 'Person',
-    name: 'Ing. Michael Linder, MSc.',
-    jobTitle: 'Founder & IT Consultant'
-  },
+  founder: { '@id': 'https://strali.solutions/#michael-linder' },
   address: {
     '@type': 'PostalAddress',
     streetAddress: 'Nötsch 219',
@@ -297,8 +312,8 @@ const SEO = ({
     <link rel="canonical" href={canonical} />
 
     {/* Language alternates (hreflang) */}
+    {/* English is a client-side toggle on the same URL, so only the German version is declared */}
     <link rel="alternate" hrefLang="de" href={canonical} />
-    <link rel="alternate" hrefLang="en" href={canonical} />
     <link rel="alternate" hrefLang="x-default" href={canonical} />
 
     {/* OpenGraph / Facebook */}
@@ -334,7 +349,7 @@ const SEO = ({
 
 
 // Combined schema for homepage
-const homepageSchema = [businessSchema, serviceSchema, websiteSchema, organizationSchema, faqSchema];
+const homepageSchema = [businessSchema, serviceSchema, websiteSchema, organizationSchema, personSchema, faqSchema];
 
 // Homepage component
 const Homepage = ({ isMenuOpen, setIsMenuOpen }) => {
@@ -424,7 +439,6 @@ const App = () => {
             </Routes>
           </main>
           <Footer />
-          <ChatWidget />
           <BackToTop />
           <CookieConsent />
         </div>

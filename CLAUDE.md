@@ -36,6 +36,8 @@ Full redesign and repositioning. Supersedes the "Dark Theme Redesign" notes belo
 ### Structure
 - Homepage sections: Hero (with data-layer diagram) → Problem → Services → Approach (`#vorgehen`) → Principles → Demos (`#ai-platforms`) → About (`#über-uns`, incl. note on confidential work + GitHub/LinkedIn) → Contact (`#kontakt`)
 - Approach section also lists the engagement models (fixed-price packages, T&M, framework agreements, handover); no published rates and no delivery-time promises
+- SEO: page meta only via Helmet (removed duplicates from index.html), hreflang only `de` + `x-default` (EN is a client-side toggle), Person schema for Michael with sameAs, no fake SearchAction, OG image 1200×630 in the new design
+- Chat widget removed (it only wrote to customer_queries.json in the container, no email notification)
 - Blog teaser (`#blog`): latest 3 posts from rednil.at, fetched at build time by `scripts/fetch-blog.mjs` (DE + EN RSS) into `src/data/blog.json`; if the feed is unreachable the committed snapshot is kept
 - The former references section (AZ time tracking) was removed from the homepage; the project stays on GitHub
 - Homepage, assessment, nav, footer and chat texts live in `src/context/homeContent.js`; legal texts stay in `LanguageContext.jsx`

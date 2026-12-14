@@ -53,7 +53,6 @@ const ITAssessment = () => {
         <meta name="description" content={description} />
         <link rel="canonical" href="https://strali.solutions/assessment" />
         <link rel="alternate" hrefLang="de" href="https://strali.solutions/assessment" />
-        <link rel="alternate" hrefLang="en" href="https://strali.solutions/assessment" />
         <link rel="alternate" hrefLang="x-default" href="https://strali.solutions/assessment" />
         <meta property="og:title" content={title} />
         <meta property="og:description" content={description} />

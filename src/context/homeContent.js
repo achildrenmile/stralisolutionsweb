@@ -193,14 +193,6 @@ export const homeContent = {
       mailClientNote: 'Öffnet Ihr E-Mail-Programm.',
       address: 'Nötsch 219, 9611 Nötsch im Gailtal'
     },
-    chat: {
-      ready: 'Wo verlieren Sie gerade Zeit? Schreiben Sie mir kurz, worum es geht.',
-      waitResponse: 'Keine Zeit, auf eine Antwort zu warten? Schicken Sie mir eine E-Mail, ich melde mich so bald wie möglich.',
-      thankYou: 'Danke! Ich melde mich so bald wie möglich bei Ihnen.',
-      error: 'Beim Senden ist leider ein Fehler aufgetreten. Bitte versuchen Sie es später noch einmal.',
-      placeholder: 'Ihre Nachricht …',
-      sendEmail: 'E-Mail senden'
-    },
     footer: {
       tagline: 'Firmenwissen, verlässlich für KI. Prüfbar statt plausibel.',
       blog: 'Blog',
@@ -432,14 +424,6 @@ export const homeContent = {
       copy: 'Copy email address',
       mailClientNote: 'Opens your email client.',
       address: 'Nötsch 219, 9611 Nötsch im Gailtal, Austria'
-    },
-    chat: {
-      ready: 'Where are you losing time right now? Tell me briefly what it’s about.',
-      waitResponse: 'No time to wait for a reply? Send me an email and I’ll get back to you as soon as possible.',
-      thankYou: 'Thank you! I’ll get back to you as soon as possible.',
-      error: 'Sorry, something went wrong while sending your message. Please try again later.',
-      placeholder: 'Your message …',
-      sendEmail: 'Send email'
     },
     footer: {
       tagline: 'Company knowledge, made reliable for AI. Verifiable, not just plausible.',

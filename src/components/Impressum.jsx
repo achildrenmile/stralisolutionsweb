@@ -20,7 +20,6 @@ const Impressum = () => {
         />
         <link rel="canonical" href="https://strali.solutions/impressum" />
         <link rel="alternate" hrefLang="de" href="https://strali.solutions/impressum" />
-        <link rel="alternate" hrefLang="en" href="https://strali.solutions/impressum" />
         <meta property="og:title" content={isGerman ? 'Impressum | Strali Solutions' : 'Legal Notice | Strali Solutions'} />
         <meta property="og:description" content={isGerman
           ? 'Impressum und rechtliche Informationen von Strali Solutions e.U.'

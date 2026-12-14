@@ -21,7 +21,6 @@ const PrivacyPolicy = () => {
         />
         <link rel="canonical" href="https://strali.solutions/datenschutz" />
         <link rel="alternate" hrefLang="de" href="https://strali.solutions/datenschutz" />
-        <link rel="alternate" hrefLang="en" href="https://strali.solutions/datenschutz" />
         <meta property="og:title" content={isGerman ? 'Datenschutzerklärung | Strali Solutions' : 'Privacy Policy | Strali Solutions'} />
         <meta property="og:description" content={isGerman
           ? 'Datenschutzerklärung von Strali Solutions e.U. - DSGVO-konforme Datenverarbeitung.'
