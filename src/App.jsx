@@ -7,6 +7,7 @@ import About from './components/About';
 import Services from './components/Services';
 import Problem from './components/Problem';
 import Approach from './components/Approach';
+import Practice from './components/Practice';
 import Principles from './components/Principles';
 import BlogTeaser from './components/BlogTeaser';
 import Contact from './components/Contact';
@@ -378,6 +379,7 @@ const Homepage = ({ isMenuOpen, setIsMenuOpen }) => {
       <Problem />
       <Services />
       <Approach />
+      <Practice />
       <Principles />
       <AIPlatforms />
       <About />

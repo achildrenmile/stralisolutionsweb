@@ -21,7 +21,7 @@ const About = () => {
         </div>
 
         <div className="lg:col-span-8">
-          <SectionHead index="06" label={t.label} title={t.title} />
+          <SectionHead index="07" label={t.label} title={t.title} />
           <div className="mt-6 max-w-2xl space-y-4 text-lg leading-relaxed text-[var(--text-muted)]">
             {t.paragraphs.map((p) => (
               <p key={p.slice(0, 24)}>{p}</p>

@@ -1,6 +1,6 @@
 # Strali Solutions
 
-> Strali Solutions e.U. is an IT consulting company in Nötsch im Gailtal, Carinthia, Austria, founded in 2017 by Ing. Michael Linder, MSc (Senior Solutions Architect, 20+ years of enterprise IT). Core focus: the data layer that gets company knowledge to AI agents reliably and verifiably — under the client's control, with a model that can be changed. Also: agentic AI, Microsoft 365 & Copilot, Google Gemini, software architecture, security by design, project leadership and mentoring. Clients range from SMBs in Carinthia to large enterprises across Austria. German and English.
+> Strali Solutions e.U. is an IT consulting company in Nötsch im Gailtal, Carinthia, Austria, founded in 2017 by Ing. Michael Linder, MSc (Senior Solutions Architect, 20+ years of enterprise IT). Core focus: the data layer that gets company knowledge to AI agents reliably and verifiably, under the client's control, with a model that can be changed. Also: agentic AI, Microsoft 365 & Copilot, Google Gemini, software architecture, security by design, project leadership and mentoring. Clients range from SMBs in Carinthia to large enterprises across Austria. German and English.
 
 Tagline: "KI, die Ihr Unternehmen wirklich kennt." (AI that actually knows your business.)
 Principle: Verifiable, not just plausible.
@@ -28,7 +28,7 @@ Most AI projects fail because of the data underneath, not the model: knowledge i
 
 ## Approach
 
-1. Engpass-Check: free, about 30 minutes — symptom, cost, urgency
+1. Engpass-Check: free, about 30 minutes: symptom, cost, urgency
 2. Analysis of the actual work: where people search, wait or do things twice; result is one problem with a measurable goal
 3. Build: a small slice with real data, on the client's infrastructure or tenant
 4. Validation: test questions with the client's experts, measured before and after; only what demonstrably works gets rolled out
@@ -55,6 +55,7 @@ Most AI projects fail because of the data underneath, not the model: knowledge i
 - [Blog by Michael Linder (rednil.at)](https://rednil.at/blog/): articles on agentic AI, verification, software factories, AI governance and the EU AI Act; [English version](https://rednil.at/en/blog/)
 - [GitHub](https://github.com/achildrenmile): open-source projects
 - [LinkedIn](https://linkedin.com/in/achildrenmile): professional background
+- Case study (anonymised, industrial company): AI-built apps and report pages that only ran on individual machines now run as HTML in SharePoint behind AD permission groups, with a dev, staging and prod path from AI coding to production
 - Most client projects are under NDA and are not published
 
 ## Service area

@@ -9,7 +9,7 @@ const AIPlatforms = () => {
   return (
     <section id="ai-platforms" className="border-t border-[var(--border)] py-20 md:py-28">
       <div className="wrap">
-        <SectionHead index="05" label={t.label} title={t.title} intro={t.intro} />
+        <SectionHead index="06" label={t.label} title={t.title} intro={t.intro} />
 
         <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
           {t.items.map((item) => (

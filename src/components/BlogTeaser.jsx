@@ -24,7 +24,7 @@ const BlogTeaser = () => {
     <section id="blog" className="border-t border-[var(--border)] py-20 md:py-28">
       <div className="wrap">
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-          <SectionHead index="07" label={t.label} title={t.title} intro={t.intro} />
+          <SectionHead index="08" label={t.label} title={t.title} intro={t.intro} />
           <a href={t.allUrl} target="_blank" rel="noopener noreferrer" className="link-arrow shrink-0">
             {t.all}
             <ExternalArrow />

@@ -8,7 +8,7 @@ const Principles = () => {
   return (
     <section id="grundsaetze" className="bg-[var(--ink)] py-20 text-white md:py-28">
       <div className="wrap grid gap-12 lg:grid-cols-12">
-        <SectionHead index="04" label={t.label} title={t.title} tone="ink" className="lg:col-span-4" />
+        <SectionHead index="05" label={t.label} title={t.title} tone="ink" className="lg:col-span-4" />
 
         <div className="grid gap-x-10 sm:grid-cols-2 lg:col-span-8">
           {t.items.map((item) => (

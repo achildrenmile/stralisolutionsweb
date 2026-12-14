@@ -118,6 +118,21 @@ export const homeContent = {
       ],
       terms: 'Konditionen richten sich nach Umfang und werden im Gespräch vereinbart.'
     },
+    practice: {
+      label: 'Aus der Praxis',
+      title: 'KI-Apps sicher in den Alltag bringen',
+      client: 'Industrieunternehmen, international tätig',
+      parts: [
+        { title: 'Ausgangslage', text: 'Mitarbeiter bauten mit KI eigene kleine Anwendungen und Report-Seiten. Die liefen nur lokal auf dem jeweiligen Rechner. Andere kamen nicht ran, und niemand hatte den Überblick, was wo läuft.' },
+        { title: 'Vorgehen', text: 'Workshops zum sinnvollen Einsatz von KI und dazu, wie Apps, die per Spezifikation mit KI entstehen, sicher in Betrieb gehen.' }
+      ],
+      resultTitle: 'Ergebnis',
+      results: [
+        'Report-Seiten laufen als HTML in SharePoint, sichtbar nur für freigegebene AD-Berechtigungsgruppen.',
+        'Ein klarer Weg von der KI-generierten App bis live: Entwicklung, Test, Produktion.',
+        'Kein eigener Server, keine neue Plattform.'
+      ]
+    },
     principles: {
       label: 'Grundsätze',
       title: 'Woran Sie mich messen können',
@@ -349,6 +364,21 @@ export const homeContent = {
         { title: 'Handover included', text: 'Decisions recorded as architecture decision records, code and data belong to you. Your team can take over at any time.' }
       ],
       terms: 'Terms depend on scope and are agreed in conversation.'
+    },
+    practice: {
+      label: 'From practice',
+      title: 'Bringing AI-built apps safely into daily use',
+      client: 'Industrial company, international',
+      parts: [
+        { title: 'Situation', text: 'Employees were building small apps and report pages with AI. They only ran locally on individual machines. Colleagues could not use them, and nobody had an overview of what was running where.' },
+        { title: 'Approach', text: 'Workshops on where AI makes sense and on how apps generated from a specification go live safely.' }
+      ],
+      resultTitle: 'Result',
+      results: [
+        'Report pages run as HTML in SharePoint, visible only to the approved AD permission groups.',
+        'A clear path from AI-generated app to production: dev, staging, prod.',
+        'No extra server, no new platform.'
+      ]
     },
     principles: {
       label: 'Principles',

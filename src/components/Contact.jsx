@@ -35,7 +35,7 @@ const Contact = () => {
     <section id="kontakt" className="border-t border-[var(--border)] py-20 md:py-28">
       <div className="wrap grid gap-12 lg:grid-cols-12">
         <div className="lg:col-span-5">
-          <SectionHead index="08" label={t.label} title={t.title} intro={t.intro} />
+          <SectionHead index="09" label={t.label} title={t.title} intro={t.intro} />
 
           <ul className="mt-10 space-y-4 text-[var(--text)]">
             <li className="flex items-center gap-3">
