@@ -27,6 +27,14 @@ const Impressum = () => {
         <meta property="og:url" content="https://strali.solutions/impressum" />
         <meta property="og:type" content="website" />
         <meta property="og:image" content="https://strali.solutions/og-image.png" />
+        <meta property="og:site_name" content="Strali Solutions" />
+        <meta property="og:locale" content="de_AT" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={isGerman ? 'Impressum | Strali Solutions' : 'Legal Notice | Strali Solutions'} />
+        <meta name="twitter:description" content={isGerman ? 'Impressum und rechtliche Informationen von Strali Solutions e.U.' : 'Legal notice and company information for Strali Solutions e.U.'} />
+        <meta name="twitter:image" content="https://strali.solutions/og-image.png" />
         <meta name="robots" content="noindex, follow" />
       </Helmet>
       <div className="pt-28 pb-20 md:pt-36">

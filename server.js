@@ -135,6 +135,9 @@ app.use('/assets', express.static(path.join(buildPath, 'assets'), {
 // Serve other static files with short cache
 app.use(express.static(buildPath, {
   maxAge: '1h',
+  // No 301 from /assessment to /assessment/: prerendered routes are served below
+  // under their canonical URL without trailing slash.
+  redirect: false,
   setHeaders: (res, filePath) => {
     // Never cache index.html
     if (filePath.endsWith('index.html')) {
@@ -160,10 +163,16 @@ app.get('*', (req, res) => {
     }
   }
 
-  // Unknown routes: serve SPA shell (200.html) so React Router handles 404 client-side
+  // Unknown routes: real 404 status with the prerendered 404 page (no soft 404 for search engines)
+  const notFoundPage = path.join(buildPath, '404.html');
+  if (fs.existsSync(notFoundPage)) {
+    return res.status(404).sendFile(notFoundPage);
+  }
+
+  // Fallback: SPA shell so React Router can render the 404 client-side
   const spaShell = path.join(buildPath, '200.html');
   if (fs.existsSync(spaShell)) {
-    return res.sendFile(spaShell);
+    return res.status(404).sendFile(spaShell);
   }
 
   // Fallback if 200.html doesn't exist (local dev without prerendering)
