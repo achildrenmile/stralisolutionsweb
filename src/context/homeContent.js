@@ -57,7 +57,7 @@ export const homeContent = {
           'Datenmodell gemeinsam mit Ihrem Fachbereich',
           'RAG, Agentic RAG und Knowledge Graphs',
           'MCP-Server oder Code-on-Demand statt Tool-Wildwuchs',
-          'Berechtigungen durchgereicht, jede Abfrage protokolliert',
+          'Berechtigungen durchgereicht',
           'Prüffragen und Regressionstests mit Ihren Fachleuten',
           'Lokale Modelle für Sensibles, Frontier-Modelle, wo es passt'
         ]
@@ -75,7 +75,7 @@ export const homeContent = {
         layerModel: 'Datenmodell',
         layerItems: ['Berechtigungen', 'Herkunft', 'Aktualität', 'Prüfung'],
         models: 'Modell',
-        modelsNote: 'austauschbar, vor jedem Wechsel getestet',
+        modelsNote: 'wechselbar, vor jedem Wechsel getestet',
         modelItems: ['Copilot', 'Gemini', 'Claude', 'lokal'],
         output: 'Antwort mit Quelle'
       },
@@ -86,7 +86,7 @@ export const homeContent = {
           { lead: 'Berechtigungen bei den Daten.', text: 'Wer was sehen darf, entscheidet nie das Modell. Gefiltert wird an der Datenquelle, bevor etwas das Modell erreicht.' },
           { lead: 'Schutz vor Manipulation.', text: 'Ein Modell kann sich nicht verlässlich selbst schützen. Deshalb prüft eine eigene Schicht Eingaben und Antworten, zum Beispiel Model Armor auf Google Cloud.' },
           { lead: 'Nachvollziehbarkeit.', text: 'Sie sehen, wer was gefragt hat und welche Quellen verwendet wurden.' },
-          { lead: 'Evaluation mit Golden Questions.', text: 'Ihr Fachbereich legt Fragen mit geprüften Antworten fest. Sie laufen bei jeder Änderung, auch wenn ein Modell abgeschaltet oder ersetzt wird.' }
+          { lead: 'Evaluation mit Prüffragen (Golden Questions).', text: 'Ihr Fachbereich legt Fragen mit geprüften Antworten fest. Sie laufen bei jeder Änderung, auch wenn ein Modell abgeschaltet oder ersetzt wird.' }
         ],
         closing: 'Dazu Architektur-Reviews und Begleitung externer Pentests.'
       },
@@ -323,7 +323,7 @@ export const homeContent = {
           'Data model built with your domain experts',
           'RAG, agentic RAG and knowledge graphs',
           'MCP servers or code on demand instead of tool sprawl',
-          'Permissions passed through, every query logged',
+          'Permissions passed through',
           'Test questions and regression tests with your domain experts',
           'Local models for sensitive data, frontier models where they fit'
         ]
@@ -352,7 +352,7 @@ export const homeContent = {
           { lead: 'Permissions stay with the data.', text: 'The model never decides who may see what. Filtering happens at the data source, before anything reaches the model.' },
           { lead: 'Protection against manipulation.', text: 'A model cannot reliably protect itself. A separate layer therefore checks inputs and answers, for example Model Armor on Google Cloud.' },
           { lead: 'Traceability.', text: 'You can see who asked what and which sources were used.' },
-          { lead: 'Evaluation with golden questions.', text: 'Your domain experts define questions with verified answers. They run on every change, including when a model is retired or replaced.' }
+          { lead: 'Evaluation with test questions (golden questions).', text: 'Your domain experts define questions with verified answers. They run on every change, including when a model is retired or replaced.' }
         ],
         closing: 'Plus architecture reviews and support for external pentests.'
       },

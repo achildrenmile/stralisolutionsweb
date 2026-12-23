@@ -3,6 +3,15 @@ import { useLanguage } from '../context/LanguageContext';
 import { Arrow, SectionHead } from './ui';
 import DataLayerDiagram from './DataLayerDiagram';
 
+// The last service card fills the rest of its row (2 columns on md, 3 on lg),
+// so the grid never ends with an empty slot.
+const LG_SPAN = { 1: 'lg:col-span-1', 2: 'lg:col-span-2', 3: 'lg:col-span-3' };
+const lastCardSpan = (i, n) => {
+  if (i !== n - 1) return '';
+  const md = n % 2 === 1 ? 'md:col-span-2' : '';
+  return `${md} ${LG_SPAN[3 - ((n - 1) % 3)]}`;
+};
+
 const Services = () => {
   const { translations } = useLanguage();
   const navigate = useNavigate();
@@ -40,8 +49,8 @@ const Services = () => {
 
         {/* Supporting services */}
         <div className="mt-5 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {t.items.map((item) => (
-            <article key={item.title} className="panel flex flex-col p-7">
+          {t.items.map((item, i) => (
+            <article key={item.title} className={`panel flex flex-col p-7 ${lastCardSpan(i, t.items.length)}`}>
               <h3 className="text-lg font-semibold text-[var(--text)]">{item.title}</h3>
               <p className="mt-3 flex-grow leading-relaxed text-[var(--text-muted)]">{item.text}</p>
               <div className="mt-6 flex flex-wrap gap-1.5">
