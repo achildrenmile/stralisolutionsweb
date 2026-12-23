@@ -1,6 +1,7 @@
 import { useNavigate } from 'react-router-dom';
 import { useLanguage } from '../context/LanguageContext';
 import { Arrow, SectionHead } from './ui';
+import DataLayerDiagram from './DataLayerDiagram';
 
 const Services = () => {
   const { translations } = useLanguage();
@@ -15,21 +16,25 @@ const Services = () => {
 
         {/* Core focus */}
         <article className="panel mt-12 grid gap-8 border-t-[3px] border-t-[var(--primary)] p-7 md:p-10 lg:grid-cols-12">
-          <div className="lg:col-span-6">
+          <div className="lg:col-span-7">
             <p className="eyebrow text-[var(--primary)]">{t.primary.tag}</p>
             <h3 className="mt-3 text-2xl font-semibold tracking-tight text-[var(--text)] md:text-3xl">
               {t.primary.title}
             </h3>
             <p className="mt-4 text-lg leading-relaxed text-[var(--text-muted)]">{t.primary.text}</p>
+            <ul className="mt-6">
+              {t.primary.points.map((p) => (
+                <li key={p} className="flex gap-3 border-b border-[var(--border)] py-3 last:border-b-0">
+                  <span className="mt-[9px] h-px w-3 shrink-0 bg-[var(--primary)]" aria-hidden="true" />
+                  <span className="text-[var(--text)]">{p}</span>
+                </li>
+              ))}
+            </ul>
           </div>
-          <ul className="lg:col-span-6 lg:pl-6">
-            {t.primary.points.map((p) => (
-              <li key={p} className="flex gap-3 border-b border-[var(--border)] py-3 last:border-b-0">
-                <span className="mt-[9px] h-px w-3 shrink-0 bg-[var(--primary)]" aria-hidden="true" />
-                <span className="text-[var(--text)]">{p}</span>
-              </li>
-            ))}
-          </ul>
+          {/* FIG. 1, formerly in the hero */}
+          <div className="-mx-4 sm:mx-0 lg:col-span-5">
+            <DataLayerDiagram />
+          </div>
         </article>
 
         {/* Supporting services */}

@@ -22,21 +22,15 @@ export const homeContent = {
       primary: 'Engpass-Check buchen',
       secondary: 'Live-Demos ansehen',
       proof: ['20+ Jahre Enterprise-IT', 'Seit 2017 selbstständig', 'Öffentliche Live-Demos'],
-      diagram: {
-        caption: 'Wo ich ansetze',
-        sources: 'Ihre Quellen',
-        sourceGroups: [
-          { label: 'Strukturiert', items: ['Datenbanken', 'ERP', 'CRM'] },
-          { label: 'Dokumente', items: ['DMS', 'Intranet', 'Fileshares'] },
-          { label: 'Austausch', items: ['E-Mail', 'Tickets', 'Chat'] }
-        ],
+      flow: {
+        scattered: 'Verstreutes Wissen',
         layer: 'Datenschicht',
-        layerNote: 'gehört Ihnen',
-        layerItems: ['Berechtigungen', 'Herkunft', 'Aktualität', 'Prüfung'],
-        models: 'Modell',
-        modelsNote: 'wechselbar',
-        modelItems: ['Copilot', 'Gemini', 'Claude', 'lokal'],
-        output: 'Antwort mit Quelle'
+        answer: 'Antwort mit Quelle',
+        label: 'Animation: Verstreutes Firmenwissen fließt durch die Datenschicht und wird zu einer Antwort mit Quelle. Veraltetes oder nicht Freigegebenes prallt an der Schicht ab und kommt nicht durch.',
+        pause: 'Animation anhalten',
+        play: 'Animation fortsetzen',
+        pauseShort: 'Pause',
+        playShort: 'Weiter'
       }
     },
     problem: {
@@ -65,6 +59,22 @@ export const homeContent = {
           'Prüffragen und Regressionstests mit Ihren Fachleuten',
           'Lokale Modelle für Sensibles, Frontier-Modelle, wo es passt'
         ]
+      },
+      diagram: {
+        caption: 'Wo ich ansetze',
+        sources: 'Ihre Quellen',
+        sourceGroups: [
+          { label: 'Strukturiert', items: ['Datenbanken', 'ERP', 'CRM'] },
+          { label: 'Dokumente', items: ['DMS', 'Intranet', 'Fileshares'] },
+          { label: 'Austausch', items: ['E-Mail', 'Tickets', 'Chat'] }
+        ],
+        layer: 'Datenschicht',
+        layerNote: 'gehört Ihnen',
+        layerItems: ['Berechtigungen', 'Herkunft', 'Aktualität', 'Prüfung'],
+        models: 'Modell',
+        modelsNote: 'wechselbar',
+        modelItems: ['Copilot', 'Gemini', 'Claude', 'lokal'],
+        output: 'Antwort mit Quelle'
       },
       items: [
         {
@@ -269,21 +279,15 @@ export const homeContent = {
       primary: 'Book a Bottleneck Check',
       secondary: 'See the live demos',
       proof: ['20+ years of enterprise IT', 'Independent since 2017', 'Public live demos'],
-      diagram: {
-        caption: 'Where I come in',
-        sources: 'Your sources',
-        sourceGroups: [
-          { label: 'Structured', items: ['Databases', 'ERP', 'CRM'] },
-          { label: 'Documents', items: ['DMS', 'Intranet', 'File shares'] },
-          { label: 'Messaging', items: ['Email', 'Tickets', 'Chat'] }
-        ],
+      flow: {
+        scattered: 'Scattered knowledge',
         layer: 'Data layer',
-        layerNote: 'owned by you',
-        layerItems: ['Permissions', 'Provenance', 'Freshness', 'Validation'],
-        models: 'Model',
-        modelsNote: 'changeable',
-        modelItems: ['Copilot', 'Gemini', 'Claude', 'local'],
-        output: 'Answer with source'
+        answer: 'Answer with source',
+        label: 'Animation: scattered company knowledge flows through the data layer and becomes an answer with a source. Outdated or unapproved content bounces off the layer and does not get through.',
+        pause: 'Pause animation',
+        play: 'Resume animation',
+        pauseShort: 'Pause',
+        playShort: 'Play'
       }
     },
     problem: {
@@ -312,6 +316,22 @@ export const homeContent = {
           'Test questions and regression tests with your domain experts',
           'Local models for sensitive data, frontier models where they fit'
         ]
+      },
+      diagram: {
+        caption: 'Where I come in',
+        sources: 'Your sources',
+        sourceGroups: [
+          { label: 'Structured', items: ['Databases', 'ERP', 'CRM'] },
+          { label: 'Documents', items: ['DMS', 'Intranet', 'File shares'] },
+          { label: 'Messaging', items: ['Email', 'Tickets', 'Chat'] }
+        ],
+        layer: 'Data layer',
+        layerNote: 'owned by you',
+        layerItems: ['Permissions', 'Provenance', 'Freshness', 'Validation'],
+        models: 'Model',
+        modelsNote: 'changeable',
+        modelItems: ['Copilot', 'Gemini', 'Claude', 'local'],
+        output: 'Answer with source'
       },
       items: [
         {
