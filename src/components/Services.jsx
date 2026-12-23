@@ -22,6 +22,7 @@ const Services = () => {
               {t.primary.title}
             </h3>
             <p className="mt-4 text-lg leading-relaxed text-[var(--text-muted)]">{t.primary.text}</p>
+            <p className="mt-4 text-lg leading-relaxed text-[var(--text-muted)]">{t.primary.text2}</p>
             <ul className="mt-6">
               {t.primary.points.map((p) => (
                 <li key={p} className="flex gap-3 border-b border-[var(--border)] py-3 last:border-b-0">
@@ -50,6 +51,27 @@ const Services = () => {
               </div>
             </article>
           ))}
+
+          {/* Running AI agents securely: full width, below the service cards */}
+          <article className="panel grid gap-8 p-7 md:col-span-2 md:p-10 lg:col-span-3 lg:grid-cols-12">
+            <div className="lg:col-span-5">
+              <h3 className="text-2xl font-semibold tracking-tight text-[var(--text)]">{t.security.title}</h3>
+              <p className="mt-4 text-lg leading-relaxed text-[var(--text-muted)]">{t.security.intro}</p>
+            </div>
+            <div className="lg:col-span-7">
+              <ul>
+                {t.security.points.map((p) => (
+                  <li key={p.lead} className="flex gap-3 border-b border-[var(--border)] py-3.5 first:pt-0">
+                    <span className="mt-[11px] h-px w-3 shrink-0 bg-[var(--primary)]" aria-hidden="true" />
+                    <p className="leading-relaxed text-[var(--text-muted)]">
+                      <strong className="font-semibold text-[var(--text)]">{p.lead}</strong> {p.text}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-4 leading-relaxed text-[var(--text)]">{t.security.closing}</p>
+            </div>
+          </article>
 
           <article className="flex flex-col gap-5 rounded-lg bg-[var(--ink)] p-7 text-white md:col-span-2 md:flex-row md:items-center md:justify-between lg:col-span-3">
             <div>

@@ -52,7 +52,9 @@ export const homeContent = {
         tag: 'Schwerpunkt',
         title: 'Datenschicht für KI-Agents',
         text: 'Damit Agents mit Ihrem Firmenwissen arbeiten, ohne zu raten: Ich bereite Ihre Quellen auf, binde sie kontrolliert an und mache Antworten überprüfbar. Ihre Daten bleiben unter Ihrer Kontrolle, das Modell bleibt wechselbar.',
+        text2: 'Am Anfang steht das Datenmodell: Was ist ein Kunde, ein Vertrag, ein gültiger Preis, und wie hängt das zusammen? Ein Modell kann nur so gut antworten wie die Daten, die es bekommt.',
         points: [
+          'Datenmodell gemeinsam mit Ihrem Fachbereich',
           'RAG, Agentic RAG und Knowledge Graphs',
           'MCP-Server oder Code-on-Demand statt Tool-Wildwuchs',
           'Berechtigungen durchgereicht, jede Abfrage protokolliert',
@@ -70,11 +72,23 @@ export const homeContent = {
         ],
         layer: 'Datenschicht',
         layerNote: 'gehört Ihnen',
+        layerModel: 'Datenmodell',
         layerItems: ['Berechtigungen', 'Herkunft', 'Aktualität', 'Prüfung'],
         models: 'Modell',
-        modelsNote: 'wechselbar',
+        modelsNote: 'austauschbar, vor jedem Wechsel getestet',
         modelItems: ['Copilot', 'Gemini', 'Claude', 'lokal'],
         output: 'Antwort mit Quelle'
+      },
+      security: {
+        title: 'KI-Agents sicher betreiben',
+        intro: 'Eine gute Demo ist noch kein sicherer Betrieb. Gerade bei Verträgen und anderen vertraulichen Daten zählt, was rund um das Modell passiert.',
+        points: [
+          { lead: 'Berechtigungen bei den Daten.', text: 'Wer was sehen darf, entscheidet nie das Modell. Gefiltert wird an der Datenquelle, bevor etwas das Modell erreicht.' },
+          { lead: 'Schutz vor Manipulation.', text: 'Ein Modell kann sich nicht verlässlich selbst schützen. Deshalb prüft eine eigene Schicht Eingaben und Antworten, zum Beispiel Model Armor auf Google Cloud.' },
+          { lead: 'Nachvollziehbarkeit.', text: 'Sie sehen, wer was gefragt hat und welche Quellen verwendet wurden.' },
+          { lead: 'Evaluation mit Golden Questions.', text: 'Ihr Fachbereich legt Fragen mit geprüften Antworten fest. Sie laufen bei jeder Änderung, auch wenn ein Modell abgeschaltet oder ersetzt wird.' }
+        ],
+        closing: 'Dazu Architektur-Reviews und Begleitung externer Pentests.'
       },
       items: [
         {
@@ -96,11 +110,6 @@ export const homeContent = {
           title: 'Architektur & Software Engineering',
           text: '.NET/C#, Python, Plattform-Engineering und GitOps. KI-gestützte Entwicklung im Software-Factory-Stil, aber mit Tests, Reviews und nachvollziehbar dokumentierten Architekturentscheidungen.',
           tags: ['.NET', 'Python', 'GitOps', 'ADR']
-        },
-        {
-          title: 'Security-by-Design',
-          text: 'Architektur-Reviews, Vorbereitung und Begleitung externer Pentests. Dazu die KI-spezifischen Risiken: Prompt Injection, Datenabfluss und zu weit gefasste Berechtigungen.',
-          tags: ['Reviews', 'Pentest-Begleitung', 'AI Security']
         },
         {
           title: 'Projektleitung & Mentoring',
@@ -309,7 +318,9 @@ export const homeContent = {
         tag: 'Core focus',
         title: 'Data layer for AI agents',
         text: 'So agents work with your company knowledge instead of guessing: I prepare your sources, connect them in a controlled way and make answers verifiable. Your data stays under your control, the model can be changed.',
+        text2: 'It starts with the data model: what is a customer, a contract, a valid price, and how do they relate? A model can only answer as well as the data it is given.',
         points: [
+          'Data model built with your domain experts',
           'RAG, agentic RAG and knowledge graphs',
           'MCP servers or code on demand instead of tool sprawl',
           'Permissions passed through, every query logged',
@@ -327,11 +338,23 @@ export const homeContent = {
         ],
         layer: 'Data layer',
         layerNote: 'owned by you',
+        layerModel: 'Data model',
         layerItems: ['Permissions', 'Provenance', 'Freshness', 'Validation'],
         models: 'Model',
-        modelsNote: 'changeable',
+        modelsNote: 'changeable, tested before every switch',
         modelItems: ['Copilot', 'Gemini', 'Claude', 'local'],
         output: 'Answer with source'
+      },
+      security: {
+        title: 'Running AI agents securely',
+        intro: 'A good demo is not yet a secure operation. With contracts and other confidential data, what matters is what happens around the model.',
+        points: [
+          { lead: 'Permissions stay with the data.', text: 'The model never decides who may see what. Filtering happens at the data source, before anything reaches the model.' },
+          { lead: 'Protection against manipulation.', text: 'A model cannot reliably protect itself. A separate layer therefore checks inputs and answers, for example Model Armor on Google Cloud.' },
+          { lead: 'Traceability.', text: 'You can see who asked what and which sources were used.' },
+          { lead: 'Evaluation with golden questions.', text: 'Your domain experts define questions with verified answers. They run on every change, including when a model is retired or replaced.' }
+        ],
+        closing: 'Plus architecture reviews and support for external pentests.'
       },
       items: [
         {
@@ -353,11 +376,6 @@ export const homeContent = {
           title: 'Architecture & software engineering',
           text: '.NET/C#, Python, platform engineering and GitOps. AI-assisted development in a software-factory style, but with tests, reviews and documented architecture decisions.',
           tags: ['.NET', 'Python', 'GitOps', 'ADR']
-        },
-        {
-          title: 'Security by design',
-          text: 'Architecture reviews, preparing for and accompanying external pentests. Plus the AI-specific risks: prompt injection, data leakage and overly broad permissions.',
-          tags: ['Reviews', 'Pentest support', 'AI security']
         },
         {
           title: 'Project leadership & mentoring',
